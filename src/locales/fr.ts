@@ -107,14 +107,14 @@ export const fr: typeof en = {
           "Electron, React et SQLite, avec une logique pure séparée des effets de bord et couverte par 230 tests. Les données restent sur le poste ; audits RGAA et RGPD avec leurs corrections.",
       },
       brickBlaster: {
-        type: "Jeu web et Windows, en cours",
+        type: "Jeu web et Windows",
         summary:
           "Remake fidèle de Brick Blaster, un casse-briques français de 1999 écrit en assembleur.",
         // Shown only on /projects, after the summary.
         summaryMore:
-          "Les règles ont été retrouvées par rétro-ingénierie de l'exécutable d'origine, et le remake corrige ce qui le rend injouable aujourd'hui.",
+          "Les règles ont été retrouvées par rétro-ingénierie de l'exécutable d'origine, et le remake corrige ce qui le rend injouable aujourd'hui. En ligne\u00a0: comptes joueurs et classement.",
         build:
-          "Moteur déterministe en TypeScript et Canvas 2D, sans moteur de jeu, avec un décodeur d'animations FLC écrit pour le projet. Outils d'analyse en Python, plus de 570 tests Vitest et une version Windows empaquetée avec Electron.",
+          "Moteur déterministe en TypeScript et Canvas 2D, sans moteur de jeu, avec un décodeur d'animations FLC écrit pour le projet. Site en React et API Fastify sur MySQL, qui rejoue chaque partie pour valider le score. Outils d'analyse en Python, plus de 570 tests Vitest et une version Windows empaquetée avec Electron.",
       },
     },
   },
