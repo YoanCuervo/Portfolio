@@ -105,14 +105,14 @@ export const en = {
           "Electron, React and SQLite, with pure logic kept apart from side effects and covered by 230 tests. Data stays on the computer; RGAA and GDPR audits with their fixes.",
       },
       brickBlaster: {
-        type: "Browser and Windows game, in progress",
+        type: "Browser and Windows game",
         summary:
           "Faithful remake of Brick Blaster, a 1999 French brick-breaker written in assembly.",
         // Shown only on /projects, after the summary.
         summaryMore:
-          "Its rules were recovered by reverse-engineering the original executable, and the remake fixes what makes it unplayable today.",
+          "Its rules were recovered by reverse-engineering the original executable, and the remake fixes what makes it unplayable today. Online: player accounts and a leaderboard.",
         build:
-          "Deterministic engine in TypeScript and Canvas 2D, with no game engine, plus an FLC animation decoder written for the project. Analysis tools in Python, over 570 Vitest tests and a Windows version packaged with Electron.",
+          "Deterministic engine in TypeScript and Canvas 2D, with no game engine, plus an FLC animation decoder written for the project. React site and a Fastify API on MySQL that replays every game to validate its score. Analysis tools in Python, over 570 Vitest tests and a Windows version packaged with Electron.",
       },
     },
   },
